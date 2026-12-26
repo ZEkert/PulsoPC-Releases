@@ -9,7 +9,7 @@
 <p><b>PulsoHUB</b> deja dos lecturas a mano en una píldora flotante. Podés ver las temperaturas de CPU y GPU, expandir el panel para revisar procesos y recibir avisos sin abrir la ventana principal.</p>
 
 <h2>Tres estilos para tus sensores</h2>
-<table><tr><th width="33%">Instrumental</th><th width="33%">Aurora</th><th width="33%">Estudio</th></tr><tr><td><a href="media/estilo0.png"><img src="media/estilo0.png" width="100%" alt="PulsoPC en estilo Instrumental"></a></td><td><a href="media/estilo1.png"><img src="media/estilo1.png" width="100%" alt="PulsoPC en estilo Aurora"></a></td><td><a href="media/estilo2.png"><img src="media/estilo2.png" width="100%" alt="PulsoPC en estilo Estudio"></a></td></tr></table>
+<table><tr><th width="33%">Instrumental</th><th width="33%">Aurora</th><th width="33%">Estudio</th></tr><tr><td><a href="media/pulsopc-instrumental-en-vivo.png"><img src="media/pulsopc-instrumental-en-vivo.png" width="100%" alt="PulsoPC en estilo Instrumental"></a></td><td><a href="media/pulsopc-aurora-en-vivo.png"><img src="media/pulsopc-aurora-en-vivo.png" width="100%" alt="PulsoPC en estilo Aurora"></a></td><td><a href="media/pulsopc-estudio-en-vivo.png"><img src="media/pulsopc-estudio-en-vivo.png" width="100%" alt="PulsoPC en estilo Estudio"></a></td></tr></table>
 <p><em>Capturas de PulsoPC en formato horizontal. Hacé clic para ampliarlas. También podés usar el panel en vertical.</em></p>
 
 <h2>Cómo empezar</h2>
