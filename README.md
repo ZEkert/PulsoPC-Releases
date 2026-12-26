@@ -9,8 +9,8 @@
 <p><b>PulsoHUB</b> deja dos lecturas a mano en una píldora flotante. Podés ver las temperaturas de CPU y GPU, expandir el panel para revisar procesos y recibir avisos sin abrir la ventana principal.</p>
 
 <h2>Tres estilos para tus sensores</h2>
-<table><tr><th width="33%">Instrumental</th><th width="33%">Aurora</th><th width="33%">Estudio</th></tr><tr><td><a href="media/estilo0.png"><img src="media/estilo0.png" width="100%" alt="Vista de diseño 1"></a></td><td><a href="media/estilo1.png"><img src="media/estilo1.png" width="100%" alt="Vista de diseño 2"></a></td><td><a href="media/estilo2.png"><img src="media/estilo2.png" width="100%" alt="Vista de diseño 3"></a></td></tr></table>
-<p><em>Bocetos en formato vertical. Hacé clic para ampliarlos. También podés usar el panel en horizontal.</em></p>
+<table><tr><th width="33%">Instrumental</th><th width="33%">Aurora</th><th width="33%">Estudio</th></tr><tr><td><a href="media/estilo0.png"><img src="media/estilo0.png" width="100%" alt="PulsoPC en estilo Instrumental"></a></td><td><a href="media/estilo1.png"><img src="media/estilo1.png" width="100%" alt="PulsoPC en estilo Aurora"></a></td><td><a href="media/estilo2.png"><img src="media/estilo2.png" width="100%" alt="PulsoPC en estilo Estudio"></a></td></tr></table>
+<p><em>Capturas de PulsoPC en formato horizontal. Hacé clic para ampliarlas. También podés usar el panel en vertical.</em></p>
 
 <h2>Cómo empezar</h2>
 <ol><li>Abrí <a href="https://github.com/ZEkert/PulsoPC-Releases/releases/latest">la última versión</a> y descargá el archivo <b>.exe</b> de PulsoPC.</li><li>Ejecutalo y aceptá el permiso de Windows. Si usás Ryzen y aparece <b>Instalar PawnIO</b>, dejalo marcado para habilitar sensores avanzados.</li><li>Desde Inicio, abrí <b>PulsoPC</b> para configurar el panel o <b>PulsoHUB</b> para usar la píldora.</li></ol>
